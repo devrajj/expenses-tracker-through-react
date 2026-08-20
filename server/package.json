@@ -18,7 +18,7 @@
   },
   "homepage": "https://github.com/devrajj/expenses-tracker-through-react#readme",
   "dependencies": {
-    "express": "^4.17.3",
+    "express": "^4.22.0",
     "nodemon": "^2.0.15"
   }
 }
